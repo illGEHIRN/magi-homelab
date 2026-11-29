@@ -1,6 +1,6 @@
 # Network
 
-Summarizes the network topology, IP addresses, roles and caveats of the local networ
+Summarizes the network topology, IP addresses, roles and caveats of the local network
 
 | Host | IP | Current Role |
 |---|---|---|
