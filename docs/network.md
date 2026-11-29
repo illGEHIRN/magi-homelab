@@ -15,7 +15,7 @@ Summarizes the network topology, IP addresses, roles and caveats of the local ne
 
 ## Standard DNS config
 
-Currently set in place for **balthasar-2**
+Currently set in place for *balthasar-2*
 
 | DNS Server | IP | Role
 |---|---|---|
