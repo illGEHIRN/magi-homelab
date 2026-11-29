@@ -1,9 +1,9 @@
-# Network
+\# Network
 
 Summarizes the network topology, IP addresses, roles and caveats of the local networ
 
 | Host | IP | Current Role |
-| :--- | :--- | :--- |
+|---|---|---|
 | router | 192.168.0.1 | gateway |
 | switch | 192.168.0.35 | managed L2 switch, PoE |
 | melchior-1 | 192.168.0.146*  | original 'lab' server |
@@ -13,3 +13,8 @@ Summarizes the network topology, IP addresses, roles and caveats of the local ne
 
 \* DHCP-assigned and made static, will adjust to maintain convention
 
+| DNS Server | IP |
+|---|---|
+| Router (to ISP's DNS) | 192.168.0.1 |
+| Cloudflare's Public DNS | 1.1.1.1 |
+| Google's Public DNS | 8.8.8.8 |
