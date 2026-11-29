@@ -1,4 +1,4 @@
-\# Network
+# Network
 
 Summarizes the network topology, IP addresses, roles and caveats of the local networ
 
@@ -13,8 +13,12 @@ Summarizes the network topology, IP addresses, roles and caveats of the local ne
 
 \* DHCP-assigned and made static, will adjust to maintain convention
 
-| DNS Server | IP |
-|---|---|
-| Router (to ISP's DNS) | 192.168.0.1 |
-| Cloudflare's Public DNS | 1.1.1.1 |
-| Google's Public DNS | 8.8.8.8 |
+## Standard DNS config
+
+Currently set in place for **balthasar-2**
+
+| DNS Server | IP | Role
+|---|---|---|
+| Router (to ISP's DNS) | 192.168.0.1 | Primary |
+| Cloudflare's Public DNS | 1.1.1.1 | Backup 1 |
+| Google's Public DNS | 8.8.8.8 | Backup 2 |
